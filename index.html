@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terragrid — Precision Planting Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Terragrid<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#system">System</a>
+      <a href="#process">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.88rem;">Book a demo</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">MENU</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="seed-field" id="seedField" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">SMART PLANTING SYSTEMS</p>
+      <h1 style="margin-top:20px;">Plant with the precision of data, <em>not the guesswork of tradition.</em></h1>
+      <p class="lede">Terragrid places every seed at the right depth, spacing, and moisture — then keeps watching long after the tractor has left the field.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Book a demo</a>
+        <a href="#system" class="btn btn-ghost">See the system</a>
+      </div>
+      <div class="hero-readout">
+        <div class="readout-item">
+          <div class="num">98.3%</div>
+          <div class="label">seed placement accuracy</div>
+        </div>
+        <div class="readout-item">
+          <div class="num">±2mm</div>
+          <div class="label">depth consistency</div>
+        </div>
+        <div class="readout-item">
+          <div class="num">24/7</div>
+          <div class="label">in-field telemetry</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">WHY IT MATTERS</p>
+        <h2>Every inch of soil is different. Most planting isn't.</h2>
+      </div>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <p class="mono">01 — EMERGENCE</p>
+          <h3>Uneven emergence</h3>
+          <p>Seeds planted at inconsistent depth emerge days apart, and yield never fully catches up by harvest.</p>
+        </div>
+        <div class="problem-card">
+          <p class="mono">02 — VISIBILITY</p>
+          <h3>Blind after planting</h3>
+          <p>Once the seeder passes, most systems stop reporting. Problems surface at harvest — too late to fix.</p>
+        </div>
+        <div class="problem-card">
+          <p class="mono">03 — INPUTS</p>
+          <h3>Guesswork inputs</h3>
+          <p>Water, fertilizer, and seed rate get set by the field as a whole, not by what's actually growing in it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEM (signature) -->
+  <section id="system" class="system">
+    <div class="wrap">
+      <div class="section-head on-dark">
+        <p class="eyebrow">THE SYSTEM</p>
+        <h2>One core sample tells the story.</h2>
+      </div>
+      <div class="system-grid">
+        <div class="system-copy">
+          <p>Terragrid is a stack, not a single machine — a surface unit, a seed-placement module, and a field of buried sensors that keep reporting for the whole season.</p>
+          <ul class="system-list">
+            <li>
+              <span class="tag">SURFACE</span>
+              <span class="txt"><strong>Field mapping unit</strong><span>Multispectral and soil-conductivity scan builds a zone map before a single seed drops.</span></span>
+            </li>
+            <li>
+              <span class="tag">SEED ZONE</span>
+              <span class="txt"><strong>Precision placement</strong><span>Depth and spacing adjust row by row in real time, to the millimeter.</span></span>
+            </li>
+            <li>
+              <span class="tag">ROOT ZONE</span>
+              <span class="txt"><strong>Buried telemetry</strong><span>Moisture, temperature, and conductivity sensors report every hour, all season.</span></span>
+            </li>
+          </ul>
+        </div>
+        <div class="core">
+          <div class="core-layer surface">
+            <span class="name">SURFACE · SOLAR + WEATHER</span>
+            <span class="reading">21.4°C</span>
+          </div>
+          <div class="core-layer seed">
+            <span class="name">SEED ZONE · 0–6cm</span>
+            <span class="reading">4.4cm ±0.2</span>
+          </div>
+          <div class="core-layer root">
+            <span class="name">ROOT ZONE · 6–30cm</span>
+            <span class="reading">MOISTURE 34%</span>
+          </div>
+          <div class="core-layer subsoil">
+            <span class="name">SUBSOIL · 30cm+</span>
+            <span class="reading">16.8°C</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>From scan to season-long signal.</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <p class="num">01</p>
+          <h3>Map the field</h3>
+          <p>A multispectral and soil scan builds a zone map of your field before you plant a single row.</p>
+        </div>
+        <div class="process-step">
+          <p class="num">02</p>
+          <h3>Plant to the millimeter</h3>
+          <p>The seeder reads the zone map and adjusts depth and spacing row by row, as conditions change underfoot.</p>
+        </div>
+        <div class="process-step">
+          <p class="num">03</p>
+          <h3>Watch it grow</h3>
+          <p>Buried sensors keep reporting all season, so you can adjust water and inputs before problems show above ground.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="results">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">RESULTS</p>
+        <h2>What growers see in the first season.</h2>
+      </div>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="num">+14%</div>
+          <div class="label">average yield lift across trial fields</div>
+        </div>
+        <div class="result-card">
+          <div class="num">22%</div>
+          <div class="label">less water used per acre</div>
+        </div>
+        <div class="result-card">
+          <div class="num">98.3%</div>
+          <div class="label">seed placement accuracy</div>
+        </div>
+        <div class="result-card">
+          <div class="num">6,000+</div>
+          <div class="label">acres under Terragrid management</div>
+        </div>
+      </div>
+      <p class="results-note">Figures reflect illustrative averages from Terragrid pilot deployments.</p>
+    </div>
+  </section>
+
+  <!-- CTA / FORM -->
+  <section id="contact" class="cta">
+    <div class="wrap cta-grid">
+      <div class="cta-copy">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>See Terragrid on your own fields.</h2>
+        <p>Tell us a bit about your operation. A member of our team will follow up to schedule a walkthrough or an on-site pilot.</p>
+        <div class="cta-contact">
+          <span>hello@terragrid.farm</span>
+          <span>+1 (555) 014-2200</span>
+          <span>Mon–Fri, 8am–6pm</span>
+        </div>
+      </div>
+      <div>
+        <form id="demoForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Jordan Reyes" required>
+            </div>
+            <div class="field">
+              <label for="farm">Farm / operation</label>
+              <input id="farm" name="farm" type="text" placeholder="Reyes Family Farms">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="jordan@farm.com" required>
+            </div>
+            <div class="field">
+              <label for="acreage">Acreage</label>
+              <select id="acreage" name="acreage">
+                <option>Under 500 acres</option>
+                <option>500–2,000 acres</option>
+                <option>2,000–10,000 acres</option>
+                <option>10,000+ acres</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">What are you hoping to solve?</label>
+            <textarea id="message" name="message" placeholder="Uneven emergence, water use, monitoring after planting..."></textarea>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary">Request a demo</button>
+            <span class="form-note">We reply within one business day.</span>
+          </div>
+          <div class="success-msg" id="successMsg">✓ Thanks — your request is in. We'll reach out within one business day.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">Terragrid<span class="dot">.</span></a>
+        <p>Precision planting systems for growers who want to know what's happening under the soil, not just at harvest.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#system">System</a>
+        <a href="#process">How it works</a>
+        <a href="#results">Results</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#top">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact">Careers</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@terragrid.farm">hello@terragrid.farm</a>
+        <a href="tel:+15550142200">+1 (555) 014-2200</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Terragrid Systems</span>
+      <span>Field data, grown responsibly.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
